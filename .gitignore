@@ -1,0 +1,20 @@
+# Solo se suben los códigos y su documentación.
+# La página web, las copias viejas y los recursos gráficos quedan solo en local.
+/web-sensores-dashboard/
+/_to_delete/
+/recursos/
+/README.md
+
+# Configuración personal del editor (rutas locales y puerto COM)
+/firmware-esp32-Serial1/.vscode/
+
+# Credenciales y datos generados por el receptor
+serial22.json
+*.json.key
+receptor-raspberry/datos/
+__pycache__/
+*.pyc
+
+# Compilaciones del firmware
+build/
+sdkconfig.old
